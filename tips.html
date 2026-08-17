@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Facts and Tips | StyleFit</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  
+  <link rel="stylesheet" href="styles/style.css"/>
+  
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Radiance StyleFit👗</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fiting-room.html">Fitting Room</a></li>
+          <li class="nav-item"><a class="nav-link" href="style-studio.html">Style Studio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tips.html">Tips & Facts</a></li>
+          <li class="nav-item"><a class="nav-link" href="quiz.html">Style Quiz</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <section class="news-carousel-section py-4" style="background: linear-gradient(135deg, #2d1b14, #4a3228);">
+    <div class="container">
+      
+      <!-- Carousel Header -->
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <span class="badge bg-danger animate-pulse">🔴 LIVE</span>
+          <span class="text-white ms-2 fw-bold">Fashion News & Updates</span>
+        </div>
+        <div>
+          <span class="text-white-50" id="liveTime"></span>
+        </div>
+      </div>
+
+     
+      <div id="newsCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        
+        <!-- Carousel Indicators (dots) -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="3"></button>
+          <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="4"></button>
+        </div>
+
+        <!-- Carousel Inner -->
+        <div class="carousel-inner rounded-4" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(10px);">
+
+
+            <div class="row align-items-center p-4 p-md-5">
+              <div class="col-md-7 text-white">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="badge bg-warning text-dark">TRENDING</span>
+                  <span class="badge bg-transparent border border-white">🔥 Hot</span>
+                </div>
+                <h2 class="display-5 fw-bold text-white">Street Style Takes Over</h2>
+                <p class="lead text-white-50">Everyday fashion is becoming the new runway. Discover how to style casual pieces for a high-fashion look.</p>
+                <div class="d-flex gap-3 mt-3">
+                  <span class="text-white-50"><i class="bi bi-clock"></i> 2 hours ago</span>
+                  <span class="text-white-50"><i class="bi bi-eye"></i> 12.4k views</span>
+                </div>
+                <a href="https://vogue.com" class="btn btn-outline-light mt-3">Read More →</a>
+              </div>
+              <div class="col-md-5 text-center">
+                <img src="images/fashiontrend.png" class="img-fluid rounded-3" alt="Fashion trend" style="max-height: 200px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="carousel-item">
+            <div class="row align-items-center p-4 p-md-5">
+              <div class="col-md-7 text-white">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="badge bg-info">COLOUR</span>
+                  <span class="badge bg-transparent border border-white">🎨 Palette</span>
+                </div>
+                <h2 class="display-5 fw-bold text-white">The Colour Everyone Wants</h2>
+                <p class="lead text-white-50">From runway to street style, discover which colours are dominating fashion right now.</p>
+                <div class="d-flex gap-3 mt-3">
+                  <span class="text-white-50"><i class="bi bi-clock"></i> 5 hours ago</span>
+                  <span class="text-white-50"><i class="bi bi-eye"></i> 8.7k views</span>
+                </div>
+                <a href="#" class="btn btn-outline-light mt-3">Read More →</a>
+              </div>
+              <div class="col-md-5 text-center">
+                <img src="images/fashion-colors.jpg" class="img-fluid rounded-3" alt="Fashion colours" style="max-height: 200px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row align-items-center p-4 p-md-5">
+              <div class="col-md-7 text-white">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="badge bg-success">AFRICAN STYLE</span>
+                  <span class="badge bg-transparent border border-white">🌍 Global</span>
+                </div>
+                <h2 class="display-5 fw-bold text-white">African Fashion Spotlight</h2>
+                <p class="lead text-white-50">Discover the designers, fabrics and styles shaping African fashion and influencing the world.</p>
+                <div class="d-flex gap-3 mt-3">
+                  <span class="text-white-50"><i class="bi bi-clock"></i> 1 day ago</span>
+                  <span class="text-white-50"><i class="bi bi-eye"></i> 5.2k views</span>
+                </div>
+                <a href="http class="btn btn-outline-light mt-3">Read More →</a>
+              </div>
+              <div class="col-md-5 text-center">
+                <img src="images/AFRIQUE.jpg" class="img-fluid rounded-3" alt="African fashion" style="max-height: 200px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+
+         
+          <div class="carousel-item">
+            <div class="row align-items-center p-4 p-md-5">
+              <div class="col-md-7 text-white">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="badge bg-success">SUSTAINABLE</span>
+                  <span class="badge bg-transparent border border-white">🌱 Eco</span>
+                </div>
+                <h2 class="display-5 fw-bold text-white">Can Fashion Go Green?</h2>
+                <p class="lead text-white-50">Exploring sustainable fashion, ethical brands and how to shop more consciously.</p>
+                <div class="d-flex gap-3 mt-3">
+                  <span class="text-white-50"><i class="bi bi-clock"></i> 2 days ago</span>
+                  <span class="text-white-50"><i class="bi bi-eye"></i> 3.1k views</span>
+                </div>
+                <a href="http://vogue.com" class="btn btn-outline-light mt-3">Read More →</a>
+              </div>
+              <div class="col-md-5 text-center">
+                <img src="images/runway3.jpeg" class="img-fluid rounded-3" alt="Sustainable fashion" style="max-height: 200px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- SLIDE 5: Tech in Fashion -->
+          <!-- ========================================== -->
+          <div class="carousel-item">
+            <div class="row align-items-center p-4 p-md-5">
+              <div class="col-md-7 text-white">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                  <span class="badge bg-primary">TECHNOLOGY</span>
+                  <span class="badge bg-transparent border border-white">💻 Digital</span>
+                </div>
+                <h2 class="display-5 fw-bold text-white">Digital Fashion is Here</h2>
+                <p class="lead text-white-50">How technology, AI and digital fashion are changing the way we experience style.</p>
+                <div class="d-flex gap-3 mt-3">
+                  <span class="text-white-50"><i class="bi bi-clock"></i> 3 days ago</span>
+                  <span class="text-white-50"><i class="bi bi-eye"></i> 7.8k views</span>
+                </div>
+                <a href="#" class="btn btn-outline-light mt-3">Read More →</a>
+              </div>
+              <div class="col-md-5 text-center">
+                <img src="images/fashion-edit.png" class="img-fluid rounded-3" alt="Digital fashion" style="max-height: 200px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel Controls (Previous/Next Buttons) -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#newsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#newsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+      </div>
+
+      <!-- Carousel Footer - News Ticker -->
+      <div class="news-ticker mt-3">
+        <div class="d-flex align-items-center gap-3 text-white-50" style="overflow: hidden;">
+          <span class="fw-bold text-warning">⚡ BREAKING:</span>
+          <marquee behavior="scroll" direction="left" scrollamount="3" style="color: rgba(255,255,255,0.7);">
+            🎯 New York Fashion Week kicks off next week right after the Notre Dam runway • 🌍 African designers dominate international runways with Ankara and more • 💚 Sustainable fashion on the rise • 👗 Vintage styles making a comeback • 🔥 Streetwear culture continues to evolve into massiveness.
+          </marquee>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <header class="magazine-hero">
+    <div class="container py-5">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <p class="text-uppercase fw-bold">The Radiance Style Edit</p>
+          <h1 class="display-2 fw-bold">Fashion<br>Culture<br>You</h1>
+          <p class="lead">Your weekly dive into fashion trends, styling ideas, industry news and everything in between</p>
+          <a href="#trending" class="btn btn-dark btn-lg">Explore Trends</a>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/fashion-edit.png" class="img-fluid rounded-4" alt="Fashion editorial">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- TRENDING SECTION -->
+  <section id="trending" class="container py-5">
+    <div class="text-center mb-5">
+      <p class="text-uppercase fw-bold">What's happening</p>
+      <h2 class="display-5 fw-bold">Trending Now 🔥</h2>
+      <p>The styles, colours and ideas everyone is talking about.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- TREND 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/fashiontrend.png" class="card-img-top" alt="Fashion trend">
+          <div class="card-body">
+            <span class="badge bg-dark">TREND ALERT</span>
+            <h4 class="card-title mt-3">Street Style Is Back</h4>
+            <p class="card-text">Discover how everyday fashion is becoming the runway.</p>
+            <button class="btn btn-outline-dark">Read More →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TREND 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/fashion-colors.jpg" class="card-img-top" alt="Fashion colours">
+          <div class="card-body">
+            <span class="badge bg-warning text-dark">COLOUR</span>
+            <h4 class="card-title mt-3">The Colour Everyone Wants</h4>
+            <p class="card-text">Explore the colours dominating fashion right now.</p>
+            <button class="btn btn-outline-dark">Read More →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TREND 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/AFRIQUE.jpg" class="card-img-top" alt="African fashion">
+          <div class="card-body">
+            <span class="badge bg-success">AFRICAN STYLE</span>
+            <h4 class="card-title mt-3">African Fashion Spotlight</h4>
+            <p class="card-text">Discover designers, fabrics and styles shaping African fashion.</p>
+            <button class="btn btn-outline-dark">Read More →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLE TIPS SECTION -->
+  <section class="style-tips py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="text-uppercase fw-bold">Editor's Picks</p>
+        <h2 class="display-5 fw-bold">Style Tips💡</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="tip-card tip-pink p-4 rounded-4">
+            <h5>STYLE TIP #01</h5>
+            <h3>The 3-Colour Rule</h3>
+            <p>Try keeping an outfit within a small colour palette to create a coordinated look.</p>
+            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#tipOne">Read Tip</button>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="tip-card tip-purple p-4 rounded-4">
+            <h5>STYLE TIP #02</h5>
+            <h3>Layer Like a Pro</h3>
+            <p>Learn how different clothing pieces can work together.</p>
+            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#tipTwo">Read Tip</button>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="tip-card tip-gold p-4 rounded-4">
+            <h5>STYLE TIP #03</h5>
+            <h3>Dress for the Occasion</h3>
+            <p>Understand how to choose outfits for different settings.</p>
+            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#tipThree">Read Tip</button>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="tip-card tip-green p-4 rounded-4">
+            <h5>STYLE TIP #04</h5>
+            <h3>Shop Smarter</h3>
+            <p>Think about quality, versatility and how often you'll wear something.</p>
+            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#tipFour">Read Tip</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS (KEEP AS IS) -->
+  <!-- ... your existing modals ... -->
+
+  <!-- FASHION NEWS SECTION -->
+  <section class="container py-5">
+    <div class="row align-items-center mb-5">
+      <div class="col">
+        <p class="text-uppercase fw-bold">Fashion Desk</p>
+        <h2 class="display-5 fw-bold">Fashion News 📰</h2>
+      </div>
+      <div class="col text-end">
+        <span class="badge bg-dark">THE LATEST</span>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-8">
+        <div class="card border-0 shadow-sm">
+          <img src="images/runway3.jpeg" class="card-img-top" alt="Fashion runway">
+          <div class="card-body p-4">
+            <small>FASHION INDUSTRY</small>
+            <h3 class="fw-bold mt-2">Inside the Changing World of Fashion</h3>
+            <p>Explore the designers, ideas, technology and cultural movements influencing the fashion industry.</p>
+            <button><a href="https://eonline.com" class="btn btn-dark">Read Article</a></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="card mb-4">
+          <div class="card-body">
+            <span class="badge bg-success">SUSTAINABILITY</span>
+            <h5 class="fw-bold mt-3">Can Fashion Become More Sustainable?</h5>
+            <p>A quick look at sustainable fashion and conscious shopping.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-body">
+            <span class="badge bg-warning text-dark">CULTURE</span>
+            <h5 class="fw-bold mt-3">The Rise of African Fashion</h5>
+            <p>Discover how African designers and creativity are influencing global fashion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP SECTION -->
+  <section class="shop-section py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="text-uppercase fw-bold">Get The Look</p>
+        <h2 class="display-5 fw-bold">Shop The Look 🛍️</h2>
+        <p>Find pieces that inspire your next outfit.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/natural.jpeg" class="card-img-top" alt="Fashion outfit">
+            <div class="card-body">
+              <h5>The Everyday Look</h5>
+              <p>Simple pieces that work for everyday styling.</p>
+              <a href="https://jumia.com" class="btn btn-dark">Shop Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/classy.jpg" class="card-img-top" alt="Elegant outfit">
+            <div class="card-body">
+              <h5>Evening Edit</h5>
+              <p>Elegant inspiration for dinners and special occasions.</p>
+              <a href="https://shein.com" class="btn btn-dark">Shop Now →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <img src="images/africa.jpg" class="card-img-top" alt="African fashion">
+            <div class="card-body">
+              <h5>African Edit</h5>
+              <p>Bold colours, prints and contemporary African style.</p>
+              <a href="https://ayc.fashion" class="btn btn-dark">Shop Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- SCRIPTS -->
+  <!-- ========================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ========================================== -->
+  <!-- LIVE TIME UPDATE -->
+  <!-- ========================================== -->
+  <script>
+    // Update live time
+    function updateLiveTime() {
+      const now = new Date();
+      const timeString = now.toLocaleTimeString('en-US', { 
+        hour: '2-digit', 
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true 
+      });
+      document.getElementById('liveTime').textContent = '🕐 ' + timeString;
+    }
+    updateLiveTime();
+    setInterval(updateLiveTime, 1000);
+
+    // Auto-play carousel
+    const carousel = document.getElementById('newsCarousel');
+    const carouselInstance = new bootstrap.Carousel(carousel, {
+      interval: 5000,  // Change slide every 5 seconds
+      pause: 'hover',  // Pause on mouse hover
+      wrap: true,      // Loop continuously
+      keyboard: true   // Allow keyboard navigation
+    });
+
+    console.log('📰 News Carousel Loaded!');
+    console.log('💡 Use arrow keys to navigate');
+    console.log('💡 Hover to pause auto-play');
+  </script>
+
+  <!-- ========================================== -->
+  <!-- ADDITIONAL CSS FOR CAROUSEL -->
+  <!-- ========================================== -->
+  <style>
+    /* ========================================== */
+    /* NEWS CAROUSEL - CUSTOM STYLES */
+    /* ========================================== */
+
+    /* Live badge pulse animation */
+    .animate-pulse {
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    /* Carousel fade effect */
+    .carousel-fade .carousel-item {
+      opacity: 0;
+      transition-duration: 0.8s;
+      transition-property: opacity;
+    }
+
+    .carousel-fade .carousel-item.active,
+    .carousel-fade .carousel-item-next.carousel-item-start,
+    .carousel-fade .carousel-item-prev.carousel-item-end {
+      opacity: 1;
+    }
+
+    .carousel-fade .carousel-item-next,
+    .carousel-fade .carousel-item-prev,
+    .carousel-fade .carousel-item.active.carousel-item-start,
+    .carousel-fade .carousel-item.active.carousel-item-end {
+      opacity: 0;
+    }
+
+    /* Custom carousel indicators */
+    .carousel-indicators button {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin: 0 5px;
+      border: 2px solid rgba(255,255,255,0.5);
+    }
+
+    .carousel-indicators .active {
+      background: #c9a96e;
+      border-color: #c9a96e;
+    }
+
+    /* News ticker */
+    .news-ticker marquee {
+      padding: 8px 0;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .news-carousel-section .display-5 {
+        font-size: 1.8rem;
+      }
+      
+      .carousel-item .row {
+        text-align: center;
+      }
+      
+      .carousel-item img {
+        max-height: 150px !important;
+        margin-top: 15px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .news-carousel-section .display-5 {
+        font-size: 1.4rem;
+      }
+      
+      .carousel-item {
+        padding: 10px !important;
+      }
+      
+      .carousel-item .lead {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+
+</body>
+</html>

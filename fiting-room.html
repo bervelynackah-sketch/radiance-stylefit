@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Fitting Room | StyleFit</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            Radiance StyleFit👗
+        </a>
+
+        <button 
+            class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="fiting-room.html">
+                        Fitting Room
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="style-studio.html">
+                        Style Studio
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="tips.html">
+                        Tips & Facts
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="quiz.html">
+                        Style Quiz
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+  <section class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">Virtual Fitting Room 👗</h1>
+        <p class="text-muted">
+            Choose an outfit and see how the pieces work together.
+        </p>
+    </div>
+
+    <div class="row g-5 align-items-start">
+
+        <!-- MANNEQUIN -->
+
+        <div class="col-lg-6 text-center">
+          <div class="fitting-area">
+
+    <img
+        id="mannequin"
+        src="images/mannequin.png"
+        alt="Fashion mannequin"
+      class="layer"
+    >
+            
+
+    <img
+        id="redDress"
+        src="images/red-gown.png"
+        alt="Red Dress"
+      class="layer d-none"
+    >
+            <img
+              id="blueDress"
+              src="images/blue2-dress.png"
+              alt="Blue Dress"
+              class="layer d-none"
+            >
+             <img
+              id="blackDress"
+              src="images/finalB.png"
+              alt="Black Dress"
+              class="layer d-none"
+            >
+             <img
+              id="floralDress"
+              src="images/floral-dress.png"
+              alt="Floral Dress"
+              class="layer d-none"
+            >
+
+</div>
+
+        <div class="col-lg-6">
+
+            <h3 class="mb-4">Choose Your Outfit</h3>
+
+            <h5>Dresses</h5>
+
+            <div class="row g-3">
+
+                <div class="col-6">
+                  
+                    <button class="btn btn-outline-dark w-100"        
+                      onclick="document.getElementById('redDress').classList.toggle('d-none')">
+                        Red Dress
+                    </button>
+                </div>
+
+                <div class="col-6">
+                    <button class="btn btn-outline-dark w-100"
+                      onclick="document.getElementById('blueDress').classList.toggle('d-none')">
+                        Blue Dress
+                    </button>
+                </div>
+
+                <div class="col-6">
+                    <button class="btn btn-outline-dark w-100"
+                      onclick="document.getElementById('floralDress').classList.toggle('d-none')">
+                        Floral Dress
+                    </button>
+                </div>
+
+                <div class="col-6">
+                    <button class="btn btn-outline-dark w-100"
+                     onclick="document.getElementById('blackDress').classList.toggle('d-none')"> 
+                        Black Dress
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <script src="scripts/script.js"></script>
+</body>
+</html>

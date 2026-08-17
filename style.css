@@ -1,0 +1,738 @@
+/* ========================================
+   ROOT VARIABLES & GLOBAL STYLES
+   ======================================== */
+:root {
+    --primary: #2d1b14;
+    --secondary: #6b4c3a;
+    --accent-gold: #c9a96e;
+    --accent-rose: #d4a0a7;
+    --accent-lavender: #b8a3c9;
+    --accent-sage: #9eb092;
+    --cream: #f8f3ec;
+    --warm-beige: #eee4d7;
+    --chocolate: #3d2a1f;
+    --coral: #e8847a;
+    --teal: #6f9e9e;
+    --mustard: #d4b87a;
+    --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--primary);
+    overflow-x: hidden;
+}
+
+main {
+    background: transparent;
+}
+
+/* ========================================
+   TYPOGRAPHY
+   ======================================== */
+h1, h2, h3, h4, .display-1, .display-2, .display-5 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    letter-spacing: -0.5px;
+}
+
+/* ========================================
+   NAVBAR - Enhanced with gradient & glow
+   ======================================== */
+.navbar {
+    background: linear-gradient(135deg, #2d1b14 0%, #4a3228 100%) !important;
+    box-shadow: 0 4px 30px rgba(45, 27, 20, 0.3);
+    padding: 12px 0;
+    position: relative;
+    z-index: 1050;
+}
+
+.navbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent-gold), var(--accent-rose), var(--accent-gold));
+    background-size: 200% 100%;
+    animation: shimmerBorder 3s ease-in-out infinite;
+}
+
+@keyframes shimmerBorder {
+    0%, 100% { background-position: -200% 0; }
+    50% { background-position: 200% 0; }
+}
+
+.navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(201, 169, 110, 0.3);
+    transition: var(--transition);
+}
+
+.navbar-brand:hover {
+    transform: scale(1.02);
+    text-shadow: 0 2px 20px rgba(201, 169, 110, 0.5);
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-weight: 500;
+    padding: 8px 18px !important;
+    border-radius: 25px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+    background: rgba(201, 169, 110, 0.15);
+    transform: translateY(-2px);
+}
+
+.navbar .nav-link.active {
+    color: #ffffff !important;
+    background: linear-gradient(135deg, var(--accent-gold), #b8955a);
+    box-shadow: 0 4px 20px rgba(201, 169, 110, 0.4);
+}
+
+.navbar .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 3px;
+    background: var(--accent-gold);
+    border-radius: 10px;
+    animation: pulseDot 2s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+    0%, 100% { opacity: 1; transform: translateX(-50%) scale(1); }
+    50% { opacity: 0.5; transform: translateX(-50%) scale(1.5); }
+}
+
+/* ========================================
+   HOME - MAGAZINE HERO
+   ======================================== */
+.magazine-hero {
+    background: linear-gradient(145deg, var(--warm-beige) 0%, #dccfc0 100%);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.magazine-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: floatGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes floatGlow {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(-50px, 30px) scale(1.1); }
+}
+
+.magazine-hero h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 50%, var(--chocolate) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+}
+
+.magazine-hero h1::after {
+    content: '✦';
+    position: absolute;
+    right: -40px;
+    top: 10px;
+    font-size: 1.8rem;
+    -webkit-text-fill-color: initial;
+    color: var(--accent-gold);
+    animation: spinStar 6s linear infinite;
+}
+
+@keyframes spinStar {
+    0% { transform: rotate(0deg) scale(1); }
+    50% { transform: rotate(180deg) scale(1.2); }
+    100% { transform: rotate(360deg) scale(1); }
+}
+
+.magazine-hero .btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+    padding: 14px 40px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.magazine-hero .btn-dark::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(201, 169, 110, 0.2), transparent);
+    transition: 0.6s;
+}
+
+.magazine-hero .btn-dark:hover::before {
+    left: 100%;
+}
+
+.magazine-hero .btn-dark:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 40px rgba(45, 27, 20, 0.3);
+}
+
+.magazine-hero img {
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(45, 27, 20, 0.2);
+    transition: var(--transition);
+}
+
+.magazine-hero img:hover {
+    transform: scale(1.02) rotate(-1deg);
+    box-shadow: 0 30px 80px rgba(45, 27, 20, 0.3);
+}
+
+/* ========================================
+   HOME - DISCOVER SECTION
+   ======================================== */
+.home-discover {
+    background: linear-gradient(135deg, #f8f3ec 0%, #eee4d7 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+.home-discover::before {
+    content: '✦';
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 3rem;
+    color: var(--accent-gold);
+    opacity: 0.15;
+}
+
+.home-discover .card {
+    border: none;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(45, 27, 20, 0.08);
+    transition: var(--transition);
+    overflow: hidden;
+    padding: 30px;
+}
+
+.home-discover .card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 60px rgba(45, 27, 20, 0.15);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.home-discover .card .badge {
+    background: linear-gradient(135deg, var(--accent-gold), #b8955a) !important;
+    color: #fff !important;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.home-discover .card .btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.home-discover .card .btn-dark:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 30px rgba(45, 27, 20, 0.25);
+}
+
+/* ========================================
+   HOME - SHOP SECTION
+   ======================================== */
+.shop-section {
+    background: linear-gradient(145deg, var(--warm-beige) 0%, #dccfc0 100%);
+    padding: 80px 0;
+    position: relative;
+}
+
+.shop-section img {
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(45, 27, 20, 0.15);
+    transition: var(--transition);
+}
+
+.shop-section img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 25px 70px rgba(45, 27, 20, 0.25);
+}
+
+.shop-section .btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+    padding: 14px 35px;
+    border-radius: 30px;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.shop-section .btn-dark:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 40px rgba(45, 27, 20, 0.3);
+}
+
+/* ========================================
+   HOME - FITTING ROOM CTA
+   ======================================== */
+.home-fitting {
+    background: linear-gradient(135deg, var(--warm-beige), #d4c5b5);
+    padding: 80px 0;
+}
+
+.home-fitting .tip-card {
+    background: linear-gradient(145deg, #f8f3ec, #e8dccb);
+    border-radius: 30px;
+    padding: 50px !important;
+    box-shadow: 0 15px 50px rgba(45, 27, 20, 0.1);
+    transition: var(--transition);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.home-fitting .tip-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 25px 70px rgba(45, 27, 20, 0.15);
+}
+
+.home-fitting .btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+    padding: 12px 35px;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.home-fitting .btn-dark:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 30px rgba(45, 27, 20, 0.25);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+footer {
+    background: linear-gradient(135deg, #1a100c, #2d1b14) !important;
+    border-top: 3px solid var(--accent-gold);
+    padding: 40px 0;
+}
+
+footer h5 {
+    color: var(--accent-gold);
+    font-size: 1.4rem;
+}
+
+footer p {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ========================================
+   FITTING ROOM PAGE
+   ======================================== */
+.fitting-area {
+    position: relative;
+    width: 450px;
+    height: 600px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #f8f3ec, #e8dccb);
+    box-shadow: 0 20px 60px rgba(45, 27, 20, 0.12);
+    transition: var(--transition);
+}
+
+.fitting-area:hover {
+    box-shadow: 0 30px 80px rgba(45, 27, 20, 0.18);
+}
+
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#mannequin {
+    width: 110%;
+    z-index: 1;
+}
+
+#redDress, #blueDress, #floralDress, #blackDress {
+    z-index: 2;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+#redDress:not(.d-none),
+#blueDress:not(.d-none),
+#floralDress:not(.d-none),
+#blackDress:not(.d-none) {
+    animation: dressReveal 0.6s ease forwards;
+}
+
+@keyframes dressReveal {
+    0% { opacity: 0; transform: scale(0.8) rotate(-5deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+#redDress {
+    top: 52px;
+    left:43px;
+    width:89%;
+    height: 89%;
+    object-fit: contain;
+}
+
+#blueDress {
+    top:66px;
+    left: 118px;
+    width:57%;
+    height:57%;
+    object-fit: contain;
+}
+
+#floralDress {
+    top:77px;
+    left: 132px;
+    width:49%;
+    height:49%;
+    object-fit: contain;
+}
+
+#blackDress {
+    top: 66px;
+    left:125px;
+    width:54%;
+    height:54%;
+    object-fit: contain;
+}
+
+/* Outfit buttons with color accents */
+.btn-outline-dark {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 30px;
+    padding: 12px 20px;
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-outline-dark::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(201, 169, 110, 0.15), transparent);
+    transition: 0.5s;
+}
+
+.btn-outline-dark:hover::before {
+    left: 100%;
+}
+
+.btn-outline-dark:hover {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(45, 27, 20, 0.2);
+    border-color: transparent;
+}
+
+/* Color-specific button hover effects */
+.btn-outline-dark[onclick*=""]:hover {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+}
+
+.btn-outline-dark[onclick*="blueDress"]:hover {
+    background: linear-gradient(135deg, #2980b9, #3498db);
+}
+
+.btn-outline-dark[onclick*="floralDress"]:hover {
+    background: linear-gradient(135deg, #6c3483, #8e44ad);
+}
+
+.btn-outline-dark[onclick*="blackDress"]:hover {
+    background: linear-gradient(135deg, #1a1a2e, #2d2d44);
+}
+
+/* ========================================
+   TIPS & FACTS PAGE
+   ======================================== */
+.style-tips {
+    background: linear-gradient(135deg, var(--primary), #1a100c);
+    padding: 80px 0;
+}
+
+.tip-card {
+    min-height: 320px;
+    border-radius: 24px;
+    padding: 30px;
+    transition: var(--transition);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.tip-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1), transparent);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.tip-card:hover::before {
+    opacity: 1;
+}
+
+.tip-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.tip-card h3 {
+    font-family: 'Georgia', serif;
+    font-weight: 700;
+}
+
+.tip-card .btn-dark {
+    background: var(--primary);
+    border: none;
+    padding: 10px 28px;
+    border-radius: 30px;
+    transition: var(--transition);
+}
+
+.tip-card .btn-dark:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.tip-pink {
+    background: linear-gradient(145deg, #f0c4c9, #e7b8bd);
+    color: var(--primary);
+}
+
+.tip-purple {
+    background: linear-gradient(145deg, #d8c8e8, #c8b6d9);
+    color: var(--primary);
+}
+
+.tip-gold {
+    background: linear-gradient(145deg, #e8cc8a, #d8b66a);
+    color: var(--primary);
+}
+
+.tip-green {
+    background: linear-gradient(145deg, #bed3b3, #aebda3);
+    color: var(--primary);
+}
+
+/* ========================================
+   CARDS - Global Enhancement
+   ======================================== */
+.card {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(45, 27, 20, 0.06);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 60px rgba(45, 27, 20, 0.12);
+}
+
+.card img {
+    height: 300px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card .badge {
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.card .btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+    border-radius: 30px;
+    padding: 10px 28px;
+    transition: var(--transition);
+}
+
+.card .btn-dark:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 25px rgba(45, 27, 20, 0.25);
+}
+
+/* ========================================
+   BUTTONS - Global
+   ======================================== */
+.btn {
+    border-radius: 30px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.btn-dark {
+    background: linear-gradient(135deg, var(--primary), var(--chocolate));
+    border: none;
+}
+
+.btn-dark:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 35px rgba(45, 27, 20, 0.25);
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 992px) {
+    .magazine-hero h1 {
+        font-size: 3.5rem;
+    }
+    
+    .fitting-area {
+        width: 100%;
+        max-width: 450px;
+        height: 450px;
+    }
+}
+
+@media(max-width: 768px) {
+    .magazine-hero {
+        text-align: center;
+        min-height: 60vh;
+    }
+
+    .magazine-hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .magazine-hero h1::after {
+        display: none;
+    }
+    
+    .home-discover .card {
+        padding: 20px;
+    }
+    
+    .tip-card {
+        min-height: 250px;
+    }
+    
+    .fitting-area {
+        height: 400px;
+    }
+}
+
+@media(max-width: 576px) {
+    
+    #redDress { top: 80px; left: 30px; width: 90%; }
+    #blueDress { top: 90px; left: 95px; width: 60%; }
+    #floralDress { top: 110px; left: 110px; width: 50%; }
+    #blackDress { top: 100px; left: 112px; width: 50%; }
+}
+    .magazine-hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .magazine-hero .btn-dark {
+        padding: 12px 28px;
+        font-size: 0.9rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .fitting-area {
+        height: 450px;
+    }
+    
+    .home-discover .card .btn-dark {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+.canvas-wrapper {
+        height: 320px;
+    }
+}
+}
+
+/* ========================================
+   SCROLL ANIMATIONS - Optional Enhancement
+   ======================================== */
+@media (prefers-reduced-motion: no-preference) {
+    .card, .tip-card, .magazine-hero img {
+        opacity: 0;
+        animation: fadeUp 0.8s ease forwards;
+    }
+    
+    .card:nth-child(1), .tip-card:nth-child(1) { animation-delay: 0.1s; }
+    .card:nth-child(2), .tip-card:nth-child(2) { animation-delay: 0.2s; }
+    .card:nth-child(3), .tip-card:nth-child(3) { animation-delay: 0.3s; }
+    .card:nth-child(4), .tip-card:nth-child(4) { animation-delay: 0.4s; }
+    
+    @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(30px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+}
